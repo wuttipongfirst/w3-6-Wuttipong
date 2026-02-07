@@ -37,7 +37,7 @@ export default function Square(){
 
             <Button title="คำนวณ" onPress={() => calSquare()}/>
                 <Button title="ไปหน้า 3" onPress={() => router.navigate('/foot')} />
-                    <Button title="Back to home" onPress={() => router.navigate('/')}/>
+                    <Button title="ไปหน้าแรก" onPress={() => router.navigate('/')}/>
         </View>
     )
 }

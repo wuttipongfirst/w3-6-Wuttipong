@@ -27,7 +27,7 @@ export default function meter(){
 
             <Button  title="คำนวณ" onPress={() => selfoot()}/>
                 <Button title="ไปหน้า 2" onPress={() => router.navigate('/square')} />
-                    <Button title="Back to home" onPress={() => router.navigate('/')}/>
+                    <Button title="ไปหน้าแรก" onPress={() => router.navigate('/')}/>
                     
         </View>
 
